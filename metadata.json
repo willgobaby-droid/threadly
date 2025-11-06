@@ -1,0 +1,5 @@
+{
+  "name": "Threadly",
+  "description": "A modern, full-stack forum application called Threadly. Users can sign up, create posts, comment, vote, and join topic-based communities. It features a responsive design, dark mode, and post sorting.",
+  "requestFramePermissions": []
+}
